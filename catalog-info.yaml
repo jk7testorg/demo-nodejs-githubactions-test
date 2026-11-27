@@ -20,4 +20,11 @@ spec:
   lifecycle: Prod
   #owner: user:default/madryx
   owner: group:default/sample-team
-  system: dssp-platform
+  dependsOn:
+    - resource:default/jenkins
+    - resource:default/argocd
+    - resource:default/sonarqube
+    - resource:default/dockerhub-registry
+    - resource:detault/prometheus
+    - resource:default/grafana
+
